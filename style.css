@@ -1,0 +1,265 @@
+/* --- الإعدادات العامة --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f8fb;
+    color: #333;
+    line-height: 1.8;
+}
+
+/* --- تنسيقات الترويسة (Header) --- */
+header {
+    background-color: #006699;
+    color: white;
+    padding: 2rem 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+header .logo h1 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+header .logo p {
+    color: #eaf4fb;
+}
+
+nav {
+    margin-top: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #ffc107;
+}
+
+/* --- تنسيقات الصفحة الرئيسية --- */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 5%;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 3rem;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h2 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 2.2rem;
+}
+
+.hero-text .quote {
+    color: #555;
+    margin: 1.5rem 0;
+    font-style: italic;
+    background-color: white;
+    padding: 1rem;
+    border-right: 4px solid #006699;
+    border-radius: 4px;
+}
+
+.features {
+    list-style: none;
+    margin: 1.5rem 0;
+}
+
+.features li {
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #222;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #00c896;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #009973;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* --- تنسيقات صفحة الخدمات --- */
+.services-section {
+    display: flex;
+    justify-content: center;
+    padding: 3rem 5%;
+}
+
+.services-card {
+    background-color: white;
+    width: 100%;
+    max-width: 800px;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: right;
+}
+
+.services-card h2 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.services-list {
+    list-style-position: inside;
+    padding: 0;
+    margin: 0;
+}
+
+.services-list li {
+    background-color: #eaf4fb;
+    color: #444;
+    margin-bottom: 0.8rem;
+    padding: 12px 15px;
+    border-right: 3px solid #006699;
+    border-radius: 4px 0 0 4px;
+    font-size: 0.95rem;
+}
+
+/* --- تنسيقات صفحة الحجز --- */
+.booking-section {
+    display: flex;
+    justify-content: center;
+    padding: 3rem 5%;
+}
+
+.booking-card {
+    background-color: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: right;
+}
+
+.booking-card h2 {
+    color: #333;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #006699;
+}
+
+.btn-blue {
+    background-color: #006699;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 1.5rem;
+    transition: background 0.3s;
+}
+
+.btn-blue:hover {
+    background-color: #004d73;
+}
+
+.address {
+    font-size: 0.9rem;
+    color: #555;
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+    margin-top: 1rem;
+}
+
+/* --- التذييل --- */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 3rem;
+    font-size: 0.85rem;
+}
+
+/* --- تنسيقات شاشات الجوال (التجاوب) --- */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 5%;
+        gap: 1.5rem;
+    }
+
+    .hero-text .quote {
+        border-right: none;
+        border-bottom: 3px solid #006699;
+        padding: 1rem;
+    }
+
+    nav ul {
+        flex-direction: row; /* جعل الروابط في صف واحد */
+        justify-content: center;
+        gap: 1.2rem; /* مسافة متوازنة بين الكلمات */
+    }
+
+    header {
+        padding: 1.5rem 5%;
+    }
+}

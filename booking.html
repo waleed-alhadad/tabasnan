@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحجز والتواصل - عيادة الجامعة الوطنية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>🦷 عيادة الجامعة الوطنية</h1>
+            <p>د. خالد هزاع الحداد</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="booking.html" class="active">التواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="booking-section">
+        <div class="booking-card">
+            <h2>احجز موعدك الآن 📋</h2>
+            
+            <div class="form-group">
+                <input type="text" id="patientName" placeholder="الاسم الكامل">
+            </div>
+            
+            <div class="form-group">
+                <input type="text" id="patientIssue" placeholder="وصف الحالة او المشكلة">
+            </div>
+
+            <button id="sendWhatsapp" class="btn-blue">إرسال عبر واتساب</button>
+
+            <p class="address">📍 العنوان: تعز - شارع جمال جولة العواضي - مبنى الجامعة الوطنية</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 جميع الحقوق محفوظة - د. خالد هزاع الحداد | الجامعة الوطنية</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const sendBtn = document.getElementById('sendWhatsapp');
+            
+            if (sendBtn) {
+                sendBtn.addEventListener('click', function() {
+                    const name = document.getElementById('patientName').value;
+                    const issue = document.getElementById('patientIssue').value;
+                    
+                    // التحقق من أن المريض أدخل اسمه
+                    if (name.trim() === '') {
+                        alert('يرجى إدخال اسمك الكريم أولاً لتتمكن من الحجز.');
+                        return; 
+                    }
+
+                    // تجهيز البيانات
+                    const phoneNumber = '967736267464';
+                    const message = `مرحباً د. خالد،\nأرغب بحجز موعد.\nالاسم: ${name}\nوصف الحالة: ${issue}`;
+                    const encodedMessage = encodeURIComponent(message);
+                    
+                    // استخدام رابط الويب الآمن لتجاوز خطأ تطبيقات المعاينة
+                    const whatsappUrl = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodedMessage}`;
+                    
+                    // الانتقال للواتساب
+                    window.location.href = whatsappUrl;
+                });
+            }
+        });
+    </script>
+</body>
+</html>
